@@ -53,6 +53,7 @@ Contoh: pelajar sampai 07:50, tetapi awak baru boleh rekod pada 08:30.
 4. Tekan butang tu.
 
 Peraturan masa tiba:
+
 - Tidak boleh selepas waktu sekarang.
 - Tidak boleh sebelum 06:00.
 - Hanya untuk hari ini.
